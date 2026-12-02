@@ -1,11 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>VOID Initiation - Blog</title>
-
- <style>
+  <meta charset="UTF-8">
+  <title>VOID Initiation</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
     @font-face {
       font-family: "FixedSys";
       src: url("fonts/fixedsys.ttf") format("truetype");
@@ -72,31 +71,86 @@
   font-style: normal;
 }
 
-  * {
-    box-sizing: border-box;
-  }
+    body {
+      font-family: "FixedSys", "Courier New", Courier, monospace;
+      margin: 0;
+      padding: 0px;
+      background: linear-gradient(90deg, #000000 60%, #0d0911 70%, #3d0a0d 100%);
+      color: #7a0014;
+    }
 
-  body {
-    font-family: "FixedSys", "Courier New", Courier, monospace;
-    margin: 0;
-    padding: 0;
-    background: linear-gradient(90deg, #000000 60%, #0d0911 70%, #3d0a0d 100%);
-    color: #7a0014;
-  }
+    nav {
+      height: 44px;
+      background: rgb(122, 0, 20);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin: 0px 0 0px;
+      box-sizing: border-box;
+      padding: 0 12px;
+      border-radius: 6px;
+    }
 
-  main a:link {
-    color: #a5022b;
-  }
+    nav a {
+      display: inline-block;
+      margin: 0 8px;
+      padding: 6px 12px;
+      font-size: 18px;
+      font-style: bold;
+      font-family: "IBM3xalt2", monospace;
+      font-weight: bold;
+      color: black;
+      background: transparent;
+      border: none;
+      text-decoration: none;
+      border-radius: 4px;
+    }
 
-  main a:visited {
-    color: #5a0909;
-  }
+    nav a:hover {
+      color: rgb(184, 58, 58);
+      background: rgba(0,0,0,0.2);
+    }
 
-  main a:hover {
-    color: rgb(184, 58, 58);
-  }
+    main {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 20px 0;
+    }
 
-   .site-header {
+    footer {
+      text-align: center;
+      padding: 15px;
+      font-size: 19px;
+      font-style: color rgb(0, 0, 0);
+      opacity: 70%;
+    }
+
+    .h {
+      text-align: left;
+      font-size: 36px;
+      font-family: "Cordata", monospace;
+      margin: 10px;
+      padding: 7px;
+      color: #7a0014;
+    }
+
+    .p {
+      text-align: left;
+      font-size: 22px;
+      font-family: "Cordata", monospace;
+      margin: 5px;
+      color: #7a0014;
+    }
+
+    .p- {
+      text-align: left;
+      font-size: 18px;
+      font-family: "IBM3xalt2", monospace;
+      margin: 5px;
+      color: #7a0014;
+    }
+
+  .site-header {
   width: 100%;
   box-sizing: border-box;
   margin: 0;
@@ -278,44 +332,6 @@
   .banner-subtitle { font-size: 12px; }
   .sigil-mark { font-size: 18px; }
 }
-
-
-  nav {
-    height: 44px;
-    background: rgb(122, 0, 20);
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    margin: 0;
-    box-sizing: border-box;
-    padding: 0 12px;
-    border-radius: 6px;
-  }
-
-  nav a {
-    display: inline-block;
-    margin: 0 8px;
-    padding: 6px 12px;
-    font-size: 18px;
-    font-family: "IBM3xalt2", monospace;
-    font-weight: bold;
-    color: black;
-    background: transparent;
-    border: none;
-    text-decoration: none;
-    border-radius: 4px;
-  }
-
-  nav a:hover {
-    color: rgb(184, 58, 58);
-    background: rgba(0, 0, 0, 0.2);
-  }
-
-  main {
-    max-width: 1000px;
-    margin: 0 auto;
-    padding: 20px 12px 40px;
-  }
 
   .terminal-bar {
     background: linear-gradient(to bottom, #1a0002, #0a0001);
@@ -518,6 +534,8 @@
     font-size: 19px;
     opacity: 70%;
   }
+  
+
 
   @media (max-width: 700px) {
     .post-card {
@@ -545,7 +563,7 @@
 </style>
 </head>
 <body>
-  <header class="site-header">
+ <header class="site-header">
   <div class="banner">
     <img src="/Images/header.webp" alt="Site banner" class="header-banner">
 
@@ -569,7 +587,7 @@
         <span class="title-main">VOID INITIATION</span>
       </h1>
       <p class="banner-subtitle">
-        Re-discovering Spirituality & Mysticism
+        A path through darkness to what lies beneath.
       </p>
     </div>
   </div>
@@ -581,6 +599,7 @@
     <a href="services.html">services✰</a>
     <a href="socials.html">socials✰</a>
   </nav>
+
 
   <main>
     <section class="blog-shell">
