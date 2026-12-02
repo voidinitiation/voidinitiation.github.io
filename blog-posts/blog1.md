@@ -581,7 +581,27 @@ Always take the harder way. First manifestation is like a first pancake, it's su
 
 <h2>THE END</h2>
 <p>VOID is alway motivated to share grounded, sensible and valuable insight, which can help You rediscover spirituaity and metaphysical practices in a fascinating and practical way.<br>
-You can support VOID's activity through a donation or sharing VOID's content - WITH THE CHOSEN ONES OF COURSE !
+You can support VOID's activity through a donation 
+  <div class="clippy-note">
+  <div class="clippy-note__stage">
+    <video
+      class="clippy-note__mascot"
+      src="/Animations/plushie_wave_alpha.webm"
+      autoplay
+      muted
+      loop
+      playsinline
+    ></video>
+  </div>
+
+  <div class="clippy-note__bubble">
+    <span class="clippy-note__title">Donation</span>
+    <p class="clippy-note__text">
+      <a href="https://example.com">DONATE HERE (PayPal)</a>
+    </p>
+  </div>
+</div>
+or sharing VOID's content - WITH THE CHOSEN ONES OF COURSE !
 Either way, the author will be thrilled. 
 I hope You're aware that VOID also has it's own community on Stoat, where we work to build a strong community of individuals who take spirituality and self betterment in a serious way ! If You're one of us, we are waiting for You !
 You can also watch VOID's videos on YouTube and {}.</p>
