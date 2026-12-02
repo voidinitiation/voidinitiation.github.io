@@ -1,58 +1,158 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <title>VOID Initiation - Blog Post</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
+  <meta charset="UTF-8">
+  <title>VOID Initiation</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <style>
-   @font-face {
-  font-family: "FixedSys";
-  src: url("fonts/fixedsys.ttf") format("truetype");
+    @font-face {
+      font-family: "FixedSys";
+      src: url("fonts/fixedsys.ttf") format("truetype");
+    }
+    @font-face {
+      font-family: "Cordata";
+      src: url("fonts/Px437_Cordata_PPC-400.ttf") format("truetype");
+    }
+    @font-face {
+      font-family: "IBM3xalt2";
+      src: url("fonts/Px437_IBM_Model3x_Alt2.ttf") format("truetype");
+    }
+    @font-face {
+      font-family: "ToshibaSat";
+      src: url("fonts/Ac437_ToshibaSat_8x16.ttf") format("truetype");
+    }
+    @font-face {
+      font-family: "PxPlusRainbow100";
+      src: url("fonts/PxPlus_Rainbow100_re_80.ttf") format("truetype");
+    }
+    @font-face {
+      font-family: "MByteMono";
+      src: url("fonts/Px437_MBytePC230_Mono.ttf");
+    }
+    @font-face {
+  font-family: "Cinzel";
+  src: url("fonts/Cinzel-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
 }
+
 @font-face {
-  font-family: "Cordata";
-  src: url("fonts/Px437_Cordata_PPC-400.ttf") format("truetype");
+  font-family: "Cinzel";
+  src: url("fonts/Cinzel-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
 }
+
 @font-face {
-  font-family: "IBM3xalt2";
-  src: url("fonts/Px437_IBM_Model3x_Alt2.ttf") format("truetype");
+  font-family: "Cormorant Garamond";
+  src: url("fonts/CormorantGaramond-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
 }
+
 @font-face {
-  font-family: "PxPlusRainbow100";
-  src: url("fonts/PxPlus_Rainbow100_re_80.ttf") format("truetype");
+  font-family: "Cormorant Garamond";
+  src: url("fonts/CormorantGaramond-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
 }
 
-* {
-  box-sizing: border-box;
+@font-face {
+  font-family: "Caudex";
+  src: url("fonts/Caudex-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
 }
 
-body {
-  font-family: "FixedSys", "Courier New", Courier, monospace;
-  margin: 0;
-  padding: 0;
-  background:
-    radial-gradient(circle at top, rgba(122, 0, 20, 0.08), transparent 35%),
-    linear-gradient(90deg, #000000 60%, #0d0911 70%, #3d0a0d 100%);
-  color: #7a0014;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: none;
+@font-face {
+  font-family: "Caudex";
+  src: url("fonts/Caudex-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
 }
 
-main a:link {
-  color: #a5022b;
-}
+    body {
+      font-family: "FixedSys", "Courier New", Courier, monospace;
+      margin: 0;
+      padding: 0px;
+      background: linear-gradient(90deg, #000000 60%, #0d0911 70%, #3d0a0d 100%);
+      color: #7a0014;
+    }
 
-main a:visited {
-  color: #5a0909;
-}
+    nav {
+      height: 44px;
+      background: rgb(122, 0, 20);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin: 0px 0 0px;
+      box-sizing: border-box;
+      padding: 0 12px;
+      border-radius: 6px;
+    }
 
-main a:hover {
-  color: rgb(184, 58, 58);
-}
+    nav a {
+      display: inline-block;
+      margin: 0 8px;
+      padding: 6px 12px;
+      font-size: 18px;
+      font-style: bold;
+      font-family: "IBM3xalt2", monospace;
+      font-weight: bold;
+      color: black;
+      background: transparent;
+      border: none;
+      text-decoration: none;
+      border-radius: 4px;
+    }
 
-.site-header {
+    nav a:hover {
+      color: rgb(184, 58, 58);
+      background: rgba(0,0,0,0.2);
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 20px 0;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      font-size: 19px;
+      font-style: color rgb(0, 0, 0);
+      opacity: 70%;
+    }
+
+    .h {
+      text-align: left;
+      font-size: 36px;
+      font-family: "Cordata", monospace;
+      margin: 10px;
+      padding: 7px;
+      color: #7a0014;
+    }
+
+    .p {
+      text-align: left;
+      font-size: 22px;
+      font-family: "Cordata", monospace;
+      margin: 5px;
+      color: #7a0014;
+    }
+
+    .p- {
+      text-align: left;
+      font-size: 18px;
+      font-family: "IBM3xalt2", monospace;
+      margin: 5px;
+      color: #7a0014;
+    }
+
+  .site-header {
   width: 100%;
+  box-sizing: border-box;
   margin: 0;
   padding: 0;
   max-width: none;
@@ -60,11 +160,13 @@ main a:hover {
 
 .banner {
   position: relative;
-  height: 250px;
+  height: 260px;
   overflow: hidden;
   width: 100%;
+  box-sizing: border-box;
   margin: 0;
   padding: 0;
+  background: #050507;
 }
 
 .header-banner {
@@ -76,37 +178,245 @@ main a:hover {
   margin: 0;
   padding: 0;
   border: 0;
-  filter: contrast(1.05) saturate(0.9) brightness(0.85);
+  filter: saturate(0.85) contrast(1.02) brightness(0.92);
 }
 
-.banner::after {
-  content: "";
+/* ========== SIGIL FRAME ========== */
+.sigil-frame {
   position: absolute;
-  inset: 0;
+  inset: 32px 56px;
+  z-index: 2;
   pointer-events: none;
-  background:
-    linear-gradient(to bottom, rgba(0, 0, 0, 0.15), transparent 25%, transparent 75%, rgba(122, 0, 20, 0.25)),
-    repeating-linear-gradient(
-      to bottom,
-      transparent 0,
-      transparent 2px,
-      rgba(122, 0, 20, 0.035) 2px,
-      rgba(122, 0, 20, 0.035) 4px
-    );
 }
 
+/* Corners */
+.sigil-corner {
+  position: absolute;
+  width: 28px;
+  height: 28px;
+  border: 2px solid #6a0012; /* deep blood red */
+  opacity: 0.95;
+}
+
+.sigil-corner.tl { top: 0; left: 0; border-right: none; border-bottom: none; }
+.sigil-corner.tr { top: 0; right: 0; border-left: none; border-bottom: none; }
+.sigil-corner.bl { bottom: 0; left: 0; border-right: none; border-top: none; }
+.sigil-corner.br { bottom: 0; right: 0; border-left: none; border-top: none; }
+
+/* Lines */
+.sigil-line {
+  position: absolute;
+  background: #4a515f; /* granite */
+  opacity: 0.9;
+}
+
+.sigil-line.top,
+.sigil-line.bottom {
+  left: 32px;
+  right: 32px;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    #6a0012 35%,
+    #4a515f 50%,
+    #6a0012 65%,
+    transparent 100%
+  );
+}
+
+.sigil-line.top { top: 14px; }
+.sigil-line.bottom { bottom: 14px; }
+
+.sigil-line.left,
+.sigil-line.right {
+  top: 32px;
+  bottom: 32px;
+  width: 1px;
+  background: linear-gradient(
+    180deg,
+    transparent 0%,
+    #6a0012 35%,
+    #4a515f 50%,
+    #6a0012 65%,
+    transparent 100%
+  );
+}
+
+.sigil-line.left { left: 14px; }
+.sigil-line.right { right: 14px; }
+
+/* Sigil mark above title */
+.sigil-mark {
+  position: absolute;
+  left: 50%;
+  top: -14px;
+  transform: translateX(-50%);
+  font-family: "Cormorant Garamond", serif;
+  font-size: 22px;
+  color: #7a0014;
+  opacity: 0.95;
+}
+
+/* ========== BANNER CONTENT ========== */
 .banner-content {
   position: absolute;
-  left: 240px;
-  top: 20px;
-  z-index: 2;
-  background: linear-gradient(90deg, #530101 0%, #660106 25%, #912638 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
+  inset: 0;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #7a0014;
+}
+
+/* Title */
+.banner-title {
+  margin: 0;
+  padding: 0;
+}
+
+.title-main {
+  font-family: "Cinzel", serif;
+  font-size: 58px;
+  font-weight: 700;
+  letter-spacing: 8px;
+  color: #7a0014; /* deep blood red */
+  text-transform: uppercase;
+  text-shadow: none; /* no glow, no blur */
+  line-height: 1.05;
+  position: relative;
+}
+
+/* Subtle granite edge for depth, not neon */
+.title-main::after {
+  content: "VOID INITIATION";
+  position: absolute;
+  inset: 0;
   color: transparent;
-  -webkit-text-fill-color: transparent;
-  margin-bottom: 0;
-  text-shadow: 0 0 10px rgba(122, 0, 20, 0.25);
+  -webkit-text-stroke: 1.2px rgba(70, 90, 110, 0.45);
+  z-index: -1;
+}
+
+/* Subtitle */
+.banner-subtitle {
+  margin: 12px 0 0 0;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 16px;
+  font-weight: 400;
+  letter-spacing: 0.8px;
+  color: #8b1f3a; /* deeper, muted red */
+  text-shadow: none;
+  max-width: 520px;
+}
+
+/* ========== RESPONSIVE ========== */
+@media (max-width: 1100px) {
+  .sigil-frame { inset: 28px 44px; }
+  .title-main { font-size: 50px; letter-spacing: 6px; }
+  .banner-subtitle { font-size: 15px; }
+}
+
+@media (max-width: 900px) {
+  .banner { height: 230px; }
+  .sigil-frame { inset: 24px 32px; }
+  .title-main { font-size: 42px; letter-spacing: 5px; }
+  .banner-subtitle { font-size: 14px; }
+}
+
+@media (max-width: 600px) {
+  .banner { height: 200px; }
+  .sigil-frame { inset: 18px 20px; }
+  .title-main { font-size: 30px; letter-spacing: 3px; }
+  .banner-subtitle { font-size: 12px; }
+  .sigil-mark { font-size: 18px; }
+}
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: "FixedSys", "Courier New", Courier, monospace;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(90deg, #000000 60%, #0d0911 70%, #3d0a0d 100%);
+    color: #7a0014;
+  }
+
+  main a:link {
+    color: #a5022b;
+  }
+
+  main a:visited {
+    color: #5a0909;
+  }
+
+  main a:hover {
+    color: rgb(184, 58, 58);
+  }
+
+
+/* Title */
+.banner-title {
+  margin: 0;
+  padding: 0;
+}
+
+.title-main {
+  font-family: "Cinzel", serif;
+  font-size: 58px;
+  font-weight: 700;
+  letter-spacing: 8px;
+  color: #7a0014; /* deep blood red */
+  text-transform: uppercase;
+  text-shadow: none; /* no glow, no blur */
+  line-height: 1.05;
+  position: relative;
+}
+
+/* Subtle granite edge for depth, not neon */
+.title-main::after {
+  content: "VOID INITIATION";
+  position: absolute;
+  inset: 0;
+  color: transparent;
+  -webkit-text-stroke: 1.2px rgba(70, 90, 110, 0.45);
+  z-index: -1;
+}
+
+/* Subtitle */
+.banner-subtitle {
+  margin: 12px 0 0 0;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 16px;
+  font-weight: 400;
+  letter-spacing: 0.8px;
+  color: #8b1f3a; /* deeper, muted red */
+  text-shadow: none;
+  max-width: 520px;
+}
+
+/* ========== RESPONSIVE ========== */
+@media (max-width: 1100px) {
+  .sigil-frame { inset: 28px 44px; }
+  .title-main { font-size: 50px; letter-spacing: 6px; }
+  .banner-subtitle { font-size: 15px; }
+}
+
+@media (max-width: 900px) {
+  .banner { height: 230px; }
+  .sigil-frame { inset: 24px 32px; }
+  .title-main { font-size: 42px; letter-spacing: 5px; }
+  .banner-subtitle { font-size: 14px; }
+}
+
+@media (max-width: 600px) {
+  .banner { height: 200px; }
+  .sigil-frame { inset: 18px 20px; }
+  .title-main { font-size: 30px; letter-spacing: 3px; }
+  .banner-subtitle { font-size: 12px; }
+  .sigil-mark { font-size: 18px; }
 }
 
 nav {
@@ -701,6 +1011,7 @@ main {
   text-decoration: underline;
 }
 
+
 footer {
   text-align: center;
   padding: 15px;
@@ -783,22 +1094,40 @@ footer {
     padding: 8px 10px;
   }
 }
+
   </style>
+</style>
 </head>
 <body>
-  <header class="site-header">
-    <div class="banner">
-      <img src="/Images/header.png" alt="Site banner" class="header-banner">
-      <div class="banner-content">
-        <h1 style="font-family: 'PxPlusRainbow100', system-ui, sans-serif; font-size:80px; padding:0; margin-top: 40px; margin-bottom: 0;">VOID INITIATION</h1>
-        <p style="font-family: 'Cordata', monospace; font-weight: bold; font-size: 19px; margin-top: 3px;">
-          Liberation project, promoting self awareness and independent thinking.<br>
-          Re-introducing spiritual philosophy and metaphysical practices in a grounded and reliable way.<br>
-          Counteracting magical thinking and modern spiritual traps.
-        </p>
-      </div>
+ <header class="site-header">
+  <div class="banner">
+    <img src="/Images/header.webp" alt="Site banner" class="header-banner">
+
+    <!-- Sigil frame -->
+    <div class="sigil-frame">
+      <div class="sigil-corner tl"></div>
+      <div class="sigil-corner tr"></div>
+      <div class="sigil-corner bl"></div>
+      <div class="sigil-corner br"></div>
+
+      <div class="sigil-line top"></div>
+      <div class="sigil-line bottom"></div>
+      <div class="sigil-line left"></div>
+      <div class="sigil-line right"></div>
+
+      <div class="sigil-mark">✦</div>
     </div>
-  </header>
+
+    <div class="banner-content">
+      <h1 class="banner-title">
+        <span class="title-main">VOID INITIATION</span>
+      </h1>
+      <p class="banner-subtitle">
+        A path through darkness to what lies beneath.
+      </p>
+    </div>
+  </div>
+</header>
 
   <nav>
     <a href="index.html">home⚝</a>
@@ -806,6 +1135,7 @@ footer {
     <a href="services.html">services✰</a>
     <a href="socials.html">socials✰</a>
   </nav>
+
 
   <main>
     <article class="single-post">
