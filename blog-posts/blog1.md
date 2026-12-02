@@ -408,7 +408,7 @@ I recommend taking a bit of time to really spend with that energy. It can be as 
   <td><img src="/Images/posts-img/void3-3.webp" alt="Alt text" width="900"></td>
     <td valign="top">
 <h2>STEP 3: Visualizing Your Demon</h2>
-Visualization is an important step in connecting to Your chosen demonic archetype. It helps You talk to them and embody them, and those two things are crucial in order to start feeling their energies act out in your life. 
+<p>Visualization is an important step in connecting to Your chosen demonic archetype. It helps You talk to them and embody them, and those two things are crucial in order to start feeling their energies act out in your life. 
 I recommend that while You do the previous step of connecting to demonic archetypes and their energies, you do the second step at the same time.<br>
 You can use Your imagination to visualize demonic flames where the demon's sigil appears. This will symbolize the beginning of your communication seance with the demon if archetype. 
 Now imagine the demon appearing on their sigil.
