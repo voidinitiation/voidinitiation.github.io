@@ -564,11 +564,11 @@ After You performed all steps mentioned, including lightening Your demon's candl
 <h2>FOR THE PEACE OF MIND</h2>
 <img src="/Images/posts-img/void3-5.webp" class="float-left" alt="Alt text" width="50">
 <p>As I understand the concerns of many people, and the overall impression the conecpt of a demon has, which is engraved in our minds since young, I prepared a couple of tips for those of You still want to try it. Here are a couple of mentions, to help You feel safer.<br>
-1. Adonai = Conjuring and working with demons, as I mentioned before, is done best when doing it in the name of "God"/Creator. Adonai is a hebrew for "Lord/Master/ALmighty/God", and was seen in magickal practices for long time. I recommend using it to assert dominance, to call upon in rituals, and so on. I also recommend writting the hebrew version of it on sigils, vessels, candles and so on. 
-2. Confidence = Persuming that hypothetically we are talking about real demonic entities, they usually feed of or haunt people in low places, fearfull, mentally unstable. As long as You have confidence and are capable of keeping Yourself mentally stable, You will be fine. Trust in one's self is very important.
-3. Treat demons as equal to you. Like people You would deal with on daily basis.You can be friends with them or tell them to piss off. They're not higher or lower. 
-4. LRP - whenever You feel unease, wanna cleanse Yourself or protect Yourself, Use the LRP.
-5. Archangels = call upon four Archangels for protection: Michael, Gabriel, Raphael and Uriel. Draw their sigils for protection.
+1. Adonai = Conjuring and working with demons, as I mentioned before, is done best when doing it in the name of "God"/Creator. Adonai is a hebrew for "Lord/Master/ALmighty/God", and was seen in magickal practices for long time. I recommend using it to assert dominance, to call upon in rituals, and so on. I also recommend writting the hebrew version of it on sigils, vessels, candles and so on.<br> 
+2. Confidence = Persuming that hypothetically we are talking about real demonic entities, they usually feed of or haunt people in low places, fearfull, mentally unstable. As long as You have confidence and are capable of keeping Yourself mentally stable, You will be fine. Trust in one's self is very important.<br> 
+3. Treat demons as equal to you. Like people You would deal with on daily basis.You can be friends with them or tell them to piss off. They're not higher or lower. <br> 
+4. LRP - whenever You feel unease, wanna cleanse Yourself or protect Yourself, Use the LRP.<br> 
+5. Archangels = call upon four Archangels for protection: Michael, Gabriel, Raphael and Uriel. Draw their sigils for protection.<br> 
 6.There exist sigils, pentegrams and similar, designed for demon's protection. As I mentioned before, if You are serious about performing ANY demon or magick rituals, please get acuainted with classic books on Goetia I mentioned earlier in my article.</p>
 <div class="clear-float"></div>
 
