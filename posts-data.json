@@ -9,12 +9,12 @@
     "thumbnail": "/Images/posts-img/19.webp"
     },
    {
-    "id": "2",
-    "slug": "OCCULT",
-    "title": "ADVANCED ASTROLOGY for Beginner",
-    "date": "December 18, 2026",
-    "summary": "How to use demonic archetypes and demonology effectively - A Practical Guide",
-    "file": "blog-posts/blog2.md",
-    "thumbnail": "/Images/posts-img/void4-6.webp"
-    }
+  "id": "2",
+  "slug": "advanced-astrology-for-beginners",
+  "title": "ADVANCED ASTROLOGY for Beginner",
+  "date": "December 18, 2026",
+  "summary": "A beginner-friendly look at the structure of an astrological birth chart: houses, zodiac signs and planets.",
+  "file": "blog-posts/blog2.md",
+  "thumbnail": "/Images/posts-img/void4-6.webp"
+}
   ]
